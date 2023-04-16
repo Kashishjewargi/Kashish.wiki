@@ -1,25 +1,7 @@
 |SL.NO|ELECTRICAL COMPONENTS|MECHANICAL COMPONENTS|MECHANISM\WORKING PRINCIPLE|LINKS ATTACHMENT                                   |
 |-----|---------------------|---------------------|---------------------------|---------------------------------------------------|
-|1.   |Arduino Uno          | sticks              |simple robotic arm which   |https://youtu.be/pjvxajK9t9Q                       |
-|     |                     |                     |depicts the action of arm  |                                                   |
-|     |                     |                     |built using potentiometers;|                                                   |
-|     |Servo motors         |hot glue             |                           |                                                   |
-|     |Robot sheild VO.2    |                     |                           |                                                   |
-|     |10K pot              |                     |                           |                                                   |
-|2.   |Arudino nano         |mini breadboard      |attachement of the sticks  |https://youtu.be/ADJGxOrEZAM                       |
-|     |4 X SG90 micro servo |sticks               |to servo motors then attach|                                                   |
-|     |motor                |                     |that to arduino then write |                                                   |
-|     |4 X rotary           |hot glue gun         |the code in arduino to make|                                                   |
-|     |potentiometer B20K   |                     |the system run.            |                                                   |
-|3.   |4 x high torque      |  4 x tyres          |   soft robotics           |https://youtu.be/DHo10H7_Y9g                       |
-|     |150 rpm 24v dc motors|  20gauge sheet metal|                           |https://www.instructables.com/Hand-Mimicking-Robot/|
-|     |30RPM 12v dc motors  |  nuts and bolts     |                           |                                                   |
-|4.   |Arduino              | 5mm foam board      |robotic arm which works on | https://youtu.be/EzJVFsuPvK4                      |                                                  
-|     |potentiometer        | screw               |the code run at the arduino|                                                   |
-|     |battery              |screw driver         |                           |                                                   |
-|     |LED light            |pot                  |                           |                                                   |
-|     | wire                |                     |                           |                                                   |
-|     |capacitor 100 micro F|                     |                           |                                                   |
-|     |servo motor          |                     |                           |                                                   |
-|     |resistor             |                     |                           |                                                   |
-|     |switch               |                     |                           |                                                   |
+|1.|Arduino nano, 4 x SG90 micro servo motor, 4 x rotary potentiometer B20k | mini breadboard, sticks , hot glue gun| attachment of the sticks to servo motor then attach that to arduino then write the code in arduino to run it later the system starts working|https://youtu.be/ADJGxOrEZAM| 
+|2.|4x high torque ,150 rpm 24v dc motors, 30 rpm 12v dc motors| 4 x tyres, 20 gauge sheet metal, nuts and bolts | soft robotics|https://www.instructables.com/Hand-Mimicking-Robot/|
+|3.|Arduino, potentiometer, battery,led light,wire, capacitor, servo motor, resistor, switch| 5mm foam board, screw, screw driver, pot| robotic arm works on the arduino code which is run at the arduino| https://youtu.be/EzJVFsuPvK4 |
+|4.|Arduino nano,servo motor x4, robotic arm, bluetooth adapter, power adapter 12volt | hot glue gun, sticks|depends upon rotation of servo motor which is controlled by a app|https://www.circuitstoday.com/simple-robotic-arm-project-using-arduino#:~:text=Arduino%20Robotic%20Arm%20Project%20%E2%80%93%20Circuit&text=of%20Arduino%20and%20the%20circuit,are%20connected%20to%20the%20servomotor.|
+|5.|Servo motors, arduino uno, robot sheild VO.2, 10K pot | sticks, hot glue gun| simple robotic arm which depicts the human arm which is build using potentiometers which will move using human efforts|https://youtu.be/pjvxajK9t9Q|
